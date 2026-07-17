@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>One-stop Enterprise IT</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+    --bg:#eef2f9;
+    --ink:#1f2937;
+    --brand:#1d4ed8;
+    --brand-dark:#0f172a;
+    --muted:#6b7280;
+    --line:#e5e7eb;
+}
+*{box-sizing:border-box;}
+body{
+    margin:0;
+    font-family:'Poppins',sans-serif;
+    background:var(--bg);
+    color:var(--ink);
+    line-height:1.55;
+}
+
+/* ---------- Hero ---------- */
+.hero{
+    position:relative;
+    background:linear-gradient(135deg,#0f172a 0%,#1e3a8a 55%,#2563eb 100%);
+    color:#fff;
+    padding:80px 50px 70px;
+    overflow:hidden;
+}
+.hero::after{
+    content:"";
+    position:absolute;
+    right:-120px;top:-120px;
+    width:420px;height:420px;
+    background:radial-gradient(circle,rgba(96,165,250,.35),transparent 70%);
+    border-radius:50%;
+}
+.hero .eyebrow{
+    text-transform:uppercase;
+    letter-spacing:3px;
+    font-size:13px;
+    font-weight:500;
+    opacity:.85;
+    margin:0 0 10px;
+}
+.hero h1{
+    margin:0;
+    font-size:52px;
+    font-weight:700;
+    line-height:1.1;
+}
+.hero p{
+    opacity:.92;
+    max-width:820px;
+    margin-top:18px;
+    font-size:18px;
+    font-weight:300;
+}
+
+/* ---------- Layout ---------- */
+.container{max-width:1400px;margin:auto;padding:40px 35px 10px;}
+.section-title{
+    margin:34px 0 18px;
+    font-weight:600;
+    font-size:24px;
+    color:#111827;
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+.section-title::before{
+    content:"";
+    width:6px;height:26px;
+    background:var(--brand);
+    border-radius:6px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:26px;
+}
+
+/* ---------- Cards ---------- */
+.card{
+    background:#fff;
+    border-radius:20px;
+    padding:28px;
+    box-shadow:0 10px 30px rgba(15,23,42,.08);
+    border:1px solid rgba(226,232,240,.7);
+    transition:transform .25s ease, box-shadow .25s ease;
+}
+.card:hover{
+    transform:translateY(-6px);
+    box-shadow:0 18px 40px rgba(29,78,216,.16);
+}
+.card h2{
+    margin:0 0 16px;
+    color:var(--brand);
+    font-size:21px;
+    border-bottom:2px solid var(--line);
+    padding-bottom:12px;
+}
+.card h4{
+    margin:20px 0 8px;
+    font-size:15px;
+    font-weight:600;
+    color:#374151;
+    text-transform:uppercase;
+    letter-spacing:.5px;
+}
+.card h4:first-of-type{margin-top:6px;}
+ul{padding-left:0;margin:0;list-style:none;}
+li{
+    margin:6px 0;
+    padding-left:22px;
+    position:relative;
+    font-size:15px;
+    color:#334155;
+}
+li::before{
+    content:"";
+    position:absolute;
+    left:4px;top:9px;
+    width:7px;height:7px;
+    border-radius:50%;
+    background:var(--brand);
+    opacity:.55;
+}
+
+/* ---------- Badges ---------- */
+.badge-card{
+    background:linear-gradient(135deg,#ffffff,#f8fafc);
+}
+.badge{
+    display:inline-block;
+    background:#dbeafe;
+    color:#1e40af;
+    padding:8px 14px;
+    border-radius:24px;
+    margin:5px;
+    font-size:13px;
+    font-weight:500;
+    transition:background .2s ease,color .2s ease;
+}
+.badge:hover{background:var(--brand);color:#fff;}
+
+/* ---------- Footer ---------- */
+.footer{
+    text-align:center;
+    color:var(--muted);
+    padding:44px 20px;
+    font-size:14px;
+}
+.footer strong{color:#334155;}
+
+@media(max-width:640px){
+    .hero{padding:56px 26px 48px;}
+    .hero h1{font-size:36px;}
+    .container{padding:26px 20px;}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+    <p class="eyebrow">Enterprise Technology Landscape</p>
+    <h1>One-stop Enterprise IT</h1>
+    <p>Overview of major software domains, business capabilities, platforms, databases, CRM systems, ERP solutions, integration technologies, analytics, and data platforms.</p>
+</header>
+
+<main class="container">
+
+    <h2 class="section-title">Business &amp; Functional Domains</h2>
+    <div class="card badge-card">
+        <span class="badge">Salesforce CRM</span>
+        <span class="badge">Siebel CRM</span>
+        <span class="badge">Sales</span>
+        <span class="badge">Service</span>
+        <span class="badge">Financial Services</span>
+        <span class="badge">Insurance</span>
+        <span class="badge">Banking</span>
+        <span class="badge">Energy</span>
+    </div>
+
+    <h2 class="section-title">Technology Portfolio</h2>
+    <div class="grid">
+
+        <div class="card">
+            <h2>Middleware</h2>
+            <ul>
+                <li>Mulesoft Anypoint platform</li>
+                <li>Oracle SOA Fusion</li>
+                <li>IBM MQ / MQ Series</li>
+                <li>MS Biztalk</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>Databases &amp; Data Management</h2>
+            <h4>Relational Databases</h4>
+            <ul>
+                <li>Oracle Database</li>
+                <li>Microsoft SQL Server</li>
+                <li>PostgreSQL</li>
+                <li>MySQL</li>
+                <li>IBM Db2</li>
+            </ul>
+            <h4>Subdomains</h4>
+            <ul>
+                <li>Database Administration (DBA)</li>
+                <li>Data Modeling</li>
+                <li>SQL Development</li>
+                <li>Performance Tuning</li>
+                <li>Backup &amp; Recovery</li>
+                <li>Replication</li>
+                <li>Data Security</li>
+            </ul>
+            <h4>Data Platforms</h4>
+            <ul>
+                <li>Redis</li>
+                <li>Snowflake</li>
+                <li>Salesforce Customer360</li>    
+                <li>Databricks</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>CRM Technologies</h2>
+            <h4>Salesforce</h4>
+            <ul>
+                <li>Sales Cloud</li>
+                <li>Service Cloud</li>
+                <li>Marketing Cloud</li>
+                <li>Content Management</li>
+                <li>Knowledge Management</li>
+                <li>Data Cloud</li>
+                <li>Tableau CRM</li>
+                <li>Einstein Analytics</li>
+            </ul>
+            <h4>Partner Relationship Management</h4>
+            <ul>
+                <li>Salesforce PRM</li>
+                <li>Oracle PRM</li>
+            </ul>
+            <h4>Siebel CRM</h4>
+            <ul>
+                <li>Siebel Sales</li>
+                <li>Siebel Service</li>
+                <li>Siebel Insurance</li>
+                <li>Siebel Financial</li>
+                <li>Siebel Automotive</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>ERP &amp; Enterprise Applications</h2>
+            <h4>Manufacturing</h4>
+            <ul>
+                <li>SAP MM/SD/WM</li>
+            </ul>
+            <h4>Enterprise Asset Management</h4>
+            <ul>
+                <li>Siebel Asset Management</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>Integration Technologies</h2>
+            <h4>Enterprise Application Integration</h4>
+            <ul>
+                <li>MuleSoft</li>
+                <li>Oracle SOA Fusion</li>
+                <li>Informatica</li>
+            </ul>
+            <h4>API Management</h4>
+            <ul>
+                <li>MuleSoft API Manager</li>
+                <li>Azure API Management</li>
+            </ul>
+            <h4>ESB</h4>
+            <ul>
+                <li>Mule ESB</li>
+                <li>Oracle Fusion Service Bus</li>
+            </ul>
+            <h4>Event-Driven Architecture</h4>
+            <ul>
+                <li>Mulesoft Anypoint MQ</li>
+                <li>Apache Kafka</li>
+                <li>RabbitMQ</li>
+            </ul>
+            <h4>ETL / ELT</h4>
+            <ul>
+                <li>Informatica</li>
+                <li>SSIS</li>
+                <li>MuleSoft</li>
+            </ul>
+        </div>
+
+    </div>
+</main>
+
+<footer class="footer">
+    <strong>One-stop Enterprise IT</strong> &bull; Enterprise Technology Portfolio &bull; Modern HTML Presentation Layout
+</footer>
+
+</body>
+</html>

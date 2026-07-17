@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>One-stop Enterprise IT</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://accounts.google.com/gsi/client" async defer></script>
+</head>
+<body>
+  <nav class="menu-bar">
+    <ul class="menu">
+      <li class="menu-item">
+        <button type="button" class="menu-trigger" aria-haspopup="true" aria-expanded="false">Product</button>
+        <ul class="submenu">
+          <li><a href="#">Features</a></li>
+          <li><a href="#">Pricing</a></li>
+          <li><a href="#">Integrations</a></li>
+          <li class="submenu-parent">
+            <a href="#" class="submenu-parent-link">Observability<span class="submenu-arrow">&rsaquo;</span></a>
+            <ul class="submenu submenu-nested">
+              <li><a href="#">1st Level</a></li>
+              <li><a href="#">2nd Level</a></li>
+              <li><a href="#">3rd Level</a></li>
+            </ul>
+          </li>
+        </ul>
+      </li>
+      <li class="menu-item">
+        <button type="button" class="menu-trigger" aria-haspopup="true" aria-expanded="false">Service</button>
+        <ul class="submenu">
+          <li><a href="#">Support</a></li>
+          <li><a href="#">Documentation</a></li>
+          <li><a href="#">Contact Sales</a></li>
+        </ul>
+      </li>
+      <li class="menu-item">
+        <button type="button" class="menu-trigger" aria-haspopup="true" aria-expanded="false">Company</button>
+        <ul class="submenu">
+          <li><a href="#" id="about-link">About Us</a></li>
+          <li><a href="#" id="contact-link">Contact</a></li>
+        </ul>
+      </li>
+      <li class="menu-item menu-item-right">
+        <a href="#" id="login-link" class="menu-trigger menu-link">Login</a>
+      </li>
+    </ul>
+  </nav>
+
+  <main class="container">
+    <div class="banner-frame">
+      <span class="bracket bracket-tl"></span>
+      <span class="bracket bracket-tr"></span>
+      <span class="bracket bracket-bl"></span>
+      <span class="bracket bracket-br"></span>
+      <img src="images/pipes.png" alt="Word Counter banner" class="banner-image" />
+    </div>
+    <h1>One-stop Enterprise IT</h1>
+    <p class="ent-lead">Overview of major software domains, business capabilities, platforms, databases, CRM systems, ERP solutions, integration technologies, analytics, and data platforms.</p>
+
+    <h2 class="ent-section-title">Business &amp; Functional Domains</h2>
+    <div class="ent-badges">
+      <span class="ent-badge">Salesforce CRM</span>
+      <span class="ent-badge">Siebel CRM</span>
+      <span class="ent-badge">Sales</span>
+      <span class="ent-badge">Service</span>
+      <span class="ent-badge">Financial Services</span>
+      <span class="ent-badge">Insurance</span>
+      <span class="ent-badge">Banking</span>
+      <span class="ent-badge">Energy</span>
+    </div>
+
+    <h2 class="ent-section-title">Technology Portfolio</h2>
+    <div class="ent-grid">
+
+      <div class="ent-card">
+        <h3>Databases &amp; Data Management</h3>
+        <h4>Relational Databases</h4>
+        <ul>
+          <li>Oracle Database</li>
+          <li>Microsoft SQL Server</li>
+          <li>PostgreSQL</li>
+          <li>MySQL</li>
+          <li>IBM Db2</li>
+        </ul>
+        <h4>Subdomains</h4>
+        <ul>
+          <li>Database Administration (DBA)</li>
+          <li>Data Modeling</li>
+          <li>SQL Development</li>
+          <li>Performance Tuning</li>
+          <li>Backup &amp; Recovery</li>
+          <li>Replication</li>
+          <li>Data Security</li>
+        </ul>
+        <h4>Data Platforms</h4>
+        <ul>
+          <li>Redis</li>
+          <li>DynamoDB</li>
+          <li>Snowflake</li>
+          <li>Amazon Redshift</li>
+          <li>Google BigQuery</li>
+          <li>Salesforce Customer360</li>
+          <li>Databricks</li>
+        </ul>
+      </div>
+
+      <div class="ent-card">
+        <h3>CRM Technologies</h3>
+        <h4>Salesforce</h4>
+        <ul>
+          <li>Sales Cloud</li>
+          <li>Service Cloud</li>
+          <li>Marketing Cloud</li>
+          <li>Content Management</li>
+          <li>Knowledge Management</li>
+          <li>Data Cloud</li>
+          <li>Tableau CRM</li>
+          <li>Einstein Analytics</li>
+        </ul>
+        <h4>Partner Relationship Management</h4>
+        <ul>
+          <li>Salesforce PRM</li>
+          <li>Oracle PRM</li>
+        </ul>
+        <h4>Siebel CRM</h4>
+        <ul>
+          <li>Siebel Sales</li>
+          <li>Siebel Service</li>
+          <li>Siebel Insurance</li>
+          <li>Siebel Financial</li>
+          <li>Siebel Automotive</li>
+        </ul>
+      </div>
+
+      <div class="ent-card">
+        <h3>ERP &amp; Enterprise Applications</h3>
+        <h4>Manufacturing</h4>
+        <ul>
+          <li>SAP Manufacturing</li>
+          <li>Oracle Manufacturing</li>
+        </ul>
+        <h4>Enterprise Asset Management</h4>
+        <ul>
+          <li>IBM Maximo</li>
+          <li>SAP EAM</li>
+        </ul>
+      </div>
+
+      <div class="ent-card">
+        <h3>Middleware &amp; Integration</h3>
+        <h4>Enterprise Application Integration</h4>
+        <ul>
+          <li>MuleSoft</li>
+          <li>Informatica</li>
+        </ul>
+        <h4>API Management</h4>
+        <ul>
+          <li>MuleSoft API Manager</li>
+          <li>Azure API Management</li>
+        </ul>
+        <h4>ESB</h4>
+        <ul>
+          <li>Mule ESB</li>
+          <li>IBM Integration Bus</li>
+          <li>Oracle Service Bus</li>
+        </ul>
+        <h4>Event-Driven Architecture</h4>
+        <ul>
+          <li>Apache Kafka</li>
+          <li>RabbitMQ</li>
+        </ul>
+        <h4>ETL / ELT</h4>
+        <ul>
+          <li>Informatica</li>
+          <li>SSIS</li>
+          <li>MuleSoft</li>
+        </ul>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- About Us modal -->
+  <div id="about-overlay" class="login-overlay" hidden>
+    <div class="login-modal" role="dialog" aria-modal="true" aria-labelledby="about-title">
+      <button type="button" class="login-close" id="about-close" aria-label="Close">&times;</button>
+      <h2 id="about-title">About Us</h2>
+      <p class="about-text"><strong>We are a Product and Solution company with ERP, CRM and Middleware Expertise</strong></p>
+    </div>
+  </div>
+
+  <!-- Contact modal -->
+  <div id="contact-overlay" class="login-overlay" hidden>
+    <div class="login-modal" role="dialog" aria-modal="true" aria-labelledby="contact-title">
+      <button type="button" class="login-close" id="contact-close" aria-label="Close">&times;</button>
+      <h2 id="contact-title">Contact</h2>
+      <p class="about-text">
+        Email: <a href="mailto:Contact@OneStopEnterpriseIT.Org">Contact@OneStopEnterpriseIT.Org</a><br />
+        Phone: <a href="tel:777-777-6666">777-777-6666</a>
+      </p>
+    </div>
+  </div>
+
+  <!-- Login modal -->
+  <div id="login-overlay" class="login-overlay" hidden>
+    <div class="login-modal" role="dialog" aria-modal="true" aria-labelledby="login-title">
+      <button type="button" class="login-close" id="login-close" aria-label="Close">&times;</button>
+      <h2 id="login-title">Log in</h2>
+
+      <form class="login-form" id="login-form">
+        <label for="login-email">Email</label>
+        <input type="email" id="login-email" name="email" placeholder="you@example.com" required />
+
+        <label for="login-password">Password</label>
+        <input type="password" id="login-password" name="password" placeholder="Enter your password" required />
+
+        <button type="submit" class="login-submit">Log in</button>
+      </form>
+
+      <div class="login-divider"><span>or continue with</span></div>
+
+      <div class="login-social">
+        <button type="button" class="social-btn social-google" id="google-signin">
+          <svg width="18" height="18" viewBox="0 0 48 48" aria-hidden="true">
+            <path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/>
+            <path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/>
+            <path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/>
+            <path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/>
+          </svg>
+          <span>Continue with Google</span>
+        </button>
+
+        <button type="button" class="social-btn social-apple">
+          <svg width="18" height="18" viewBox="0 0 384 512" aria-hidden="true" fill="currentColor">
+            <path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/>
+          </svg>
+          <span>Continue with Apple</span>
+        </button>
+      </div>
+
+      <!-- Shown after a successful Google sign-in -->
+      <div id="login-profile" class="login-profile" hidden>
+        <img id="profile-avatar" class="profile-avatar" alt="" />
+        <p class="profile-name" id="profile-name"></p>
+        <p class="profile-email" id="profile-email"></p>
+        <button type="button" class="login-submit" id="profile-signout">Sign out</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
